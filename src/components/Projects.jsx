@@ -16,6 +16,7 @@ import RegalImg from "../assets/regal.webp";
 import ForestImg from "../assets/forest.webp";
 import BenisonImg from "../assets/benison.webp";
 import LeadmanImg from "../assets/leadman.webp";
+import RoyalRubyImg from "../assets/royalrubybow.webp";
 
 const categories = ["All", "Code", "CMS", "Dark", "E-commerce", "Light", "Web Hosting"];
 
@@ -37,6 +38,15 @@ const items = [
     type: "E-commerce",
     description:
       "A luxury ladies' fashion store with category browsing, quick add to cart, wishlist, sale badges and a style journal.",
+  },
+  {
+    name: "Royal Ruby Bows",
+    img: RoyalRubyImg,
+    link: "https://royalrubybow.com/",
+    category: ["CMS", "Light", "E-commerce"],
+    type: "E-commerce",
+    description:
+      "A handcrafted children's hair bow store built on WooCommerce, with collection browsing, custom bow requests, wishlists and WhatsApp ordering.",
   },
   {
     name: "Forest Sentry",

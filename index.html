@@ -11,46 +11,61 @@
       rel="stylesheet"
     />
 
-    <title>Chosen Akinnola | Software Developer</title>
+    <title>Chosen Akinnola | Software Developer, SEO &amp; AEO Specialist</title>
     <meta
       name="description"
-      content="Chosen Akinnola is a software developer building high-performance web applications, e-commerce stores, and automation tools, optimised for search engines and AI answer engines (SEO and AEO)."
+      content="Chosen Akinnola is a software developer with 5+ years' experience building web applications, e-commerce stores and automation tools in React, Next.js and WordPress — optimised for search engines and AI answer engines (SEO and AEO)."
     />
     <meta
       name="keywords"
-      content="Chosen Akinnola, Software Developer, React Developer, Web Developer, SEO, AEO, Answer Engine Optimization, Portfolio"
+      content="Chosen Akinnola, Software Developer, React Developer, Next.js Developer, WordPress Developer, E-commerce Developer, SEO, AEO, Answer Engine Optimization, Nigeria, Portfolio"
     />
     <meta name="author" content="Chosen Akinnola" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://chosen-akinnola.vercel.app/" />
 
     <!-- THEME COLOR (mobile browsers) -->
     <meta name="theme-color" content="#0f0f0f" />
 
     <!-- FAVICON -->
     <link rel="icon" type="image/png" href="/Tim.png" />
+    <link rel="apple-touch-icon" href="/Tim.png" />
 
     <!-- OPEN GRAPH (SOCIAL SHARING) -->
-    <meta property="og:title" content="Chosen Akinnola | Software Developer" />
+    <meta property="og:site_name" content="Chosen Akinnola" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Chosen Akinnola | Software Developer, SEO &amp; AEO Specialist" />
     <meta
       property="og:description"
       content="Software developer building modern, responsive, high-performance products — built to rank in search and in AI answers. Explore my work, services, and projects."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://chosen-akinnola.vercel.app" />
+    <meta property="og:url" content="https://chosen-akinnola.vercel.app/" />
     <meta
       property="og:image"
-      content="https://chosen-akinnola.vercel.app/Tim.png"
+      content="https://chosen-akinnola.vercel.app/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Chosen Akinnola, Software Developer — React, Next.js, WordPress, SEO, AEO"
     />
 
     <!-- TWITTER / X -->
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Chosen Akinnola | Software Developer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Chosen Akinnola | Software Developer, SEO &amp; AEO Specialist" />
     <meta
       name="twitter:description"
       content="Crafting modern software with clean design, performance, scalability, and AI-search visibility in mind."
     />
     <meta
       name="twitter:image"
-      content="https://chosen-akinnola.vercel.app/Tim.png"
+      content="https://chosen-akinnola.vercel.app/og-image.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Chosen Akinnola, Software Developer — React, Next.js, WordPress, SEO, AEO"
     />
 
     <!-- ⭐ FORCE DARK THEME IMMEDIATELY -->
@@ -67,27 +82,215 @@
       })();
     </script>
 
-    <!-- TAILWIND COMPILED CSS -->
-    <link rel="stylesheet" href="/dist/output.css" />
-
-    <!-- Structured data -->
+    <!--
+      STRUCTURED DATA
+      This is the main thing AI answer engines (ChatGPT, Perplexity, Google AI
+      Overviews, Claude) can read, because most of them do NOT execute
+      JavaScript. Keep the projects below in sync with src/components/Projects.jsx.
+    -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Chosen Akinnola",
-        "jobTitle": "Software Developer",
-        "url": "https://chosen-akinnola.vercel.app/",
-        "knowsAbout": [
-          "Software Development",
-          "Web Development",
-          "React",
-          "Next.js",
-          "E-commerce Development",
-          "Search Engine Optimization",
-          "Answer Engine Optimization"
-        ],
-        "sameAs": ["https://github.com/Choisis21/"]
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://chosen-akinnola.vercel.app/#person",
+            "name": "Chosen Akinnola",
+            "alternateName": "Chosen",
+            "jobTitle": "Software Developer",
+            "description": "Software developer building web applications, e-commerce stores and automation tools, optimised for search engines and AI answer engines.",
+            "url": "https://chosen-akinnola.vercel.app/",
+            "image": "https://chosen-akinnola.vercel.app/og-image.png",
+            "nationality": "Nigerian",
+            "knowsLanguage": "en",
+            "knowsAbout": [
+              "Software Development",
+              "Web Development",
+              "Front-End Development",
+              "React",
+              "Next.js",
+              "JavaScript",
+              "Tailwind CSS",
+              "WordPress",
+              "Shopify",
+              "WooCommerce",
+              "E-commerce Development",
+              "Web Hosting",
+              "DNS Management",
+              "Search Engine Optimization",
+              "Answer Engine Optimization"
+            ],
+            "sameAs": ["https://github.com/Choisis21/"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://chosen-akinnola.vercel.app/#website",
+            "url": "https://chosen-akinnola.vercel.app/",
+            "name": "Chosen Akinnola — Software Developer",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://chosen-akinnola.vercel.app/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://chosen-akinnola.vercel.app/#profilepage",
+            "url": "https://chosen-akinnola.vercel.app/",
+            "name": "Chosen Akinnola | Software Developer, SEO & AEO Specialist",
+            "isPartOf": { "@id": "https://chosen-akinnola.vercel.app/#website" },
+            "about": { "@id": "https://chosen-akinnola.vercel.app/#person" },
+            "primaryImageOfPage": "https://chosen-akinnola.vercel.app/og-image.png"
+          },
+          {
+            "@type": "Service",
+            "name": "Web Development",
+            "provider": { "@id": "https://chosen-akinnola.vercel.app/#person" },
+            "description": "High-performance, responsive websites that rank on Google, get cited by AI answer engines, and turn visitors into customers."
+          },
+          {
+            "@type": "Service",
+            "name": "Software Development",
+            "provider": { "@id": "https://chosen-akinnola.vercel.app/#person" },
+            "description": "Custom web applications, dashboards and internal tools — from database and API to interface — that scale with your business."
+          },
+          {
+            "@type": "Service",
+            "name": "Website Maintenance",
+            "provider": { "@id": "https://chosen-akinnola.vercel.app/#person" },
+            "description": "Updates, security, performance and search visibility so your site stays fast, safe, and easy for people and AI assistants to find."
+          },
+          {
+            "@type": "Service",
+            "name": "DNS Management",
+            "provider": { "@id": "https://chosen-akinnola.vercel.app/#person" },
+            "description": "Domain routing and DNS configuration for fast, secure and uninterrupted access to your website."
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://chosen-akinnola.vercel.app/#projects",
+            "name": "Projects by Chosen Akinnola",
+            "itemListOrder": "https://schema.org/ItemListOrderDescending",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "AfriBudget",
+                  "url": "https://afribudget.zumahost.org/",
+                  "description": "A budgeting platform that lets users track expenses, avoid impulse spending, manage money and reach financial goals."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Regal Wears",
+                  "url": "https://regalwears.vercel.app/",
+                  "description": "A luxury ladies' fashion store with category browsing, quick add to cart, wishlist, sale badges and a style journal."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Royal Ruby Bows",
+                  "url": "https://royalrubybow.com/",
+                  "description": "A handcrafted children's hair bow store built on WooCommerce, with collection browsing, custom bow requests, wishlists and WhatsApp ordering."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Forest Sentry",
+                  "url": "https://forestsentry.com/",
+                  "description": "An Oregon manufacturer selling heavy-duty forestry road gates, solar-powered security systems and fire suppression equipment online."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Benison Home Medicare",
+                  "url": "https://benison.ng/",
+                  "description": "A home care provider offering skilled nursing, medication management and companionship, with tailored care plans and 24/7 booking."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "TheLeadMan Africa",
+                  "url": "https://www.theleadman.org/",
+                  "description": "A leadership training brand equipping legislators, entrepreneurs and young professionals with the soft skills that drive career growth."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "FifiLondon",
+                  "url": "https://fifilondon.co/",
+                  "description": "A modern women's fashion store built to match each season, with new arrivals, shopping options and customer support information."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "A & G Law Firm",
+                  "url": "https://adegbalawfirm.vercel.app/",
+                  "description": "A website for an award-winning law firm in Nigeria, built with React, Tailwind CSS, React Router, Framer Motion and Calendly."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Zuma Host",
+                  "url": "https://zumahost.org/",
+                  "description": "A web hosting business built with React, automating billing, accounts, emails, webhooks and support tickets."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Victoria's Foundation",
+                  "url": "https://www.victoriasfundacion.nl/",
+                  "description": "A Netherlands-based NGO enhancing living conditions by providing skill training to empower and uplift communities."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Corvus Aurum",
+                  "description": "A gold-backed NFT platform with OpenSea listings and MetaMask integration, developed as a subsidiary of a premium ring business."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Victoria's Cloud",
+                  "description": "Fast, scalable web hosting in the Netherlands, generating profits to support Victoria's Foundation's community programs."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
@@ -100,6 +303,75 @@
 
   <body>
     <div id="root"></div>
+
+    <!--
+      Crawlers that do not run JavaScript (most AI answer engines) would
+      otherwise see an empty page. This mirrors the rendered content.
+    -->
+    <noscript>
+      <h1>Chosen Akinnola — Software Developer</h1>
+      <p>
+        I build fast, scalable, and conversion-focused websites for modern
+        brands. Highly recommended for brands that value performance and
+        precision. 5+ years of experience, 10+ projects delivered.
+      </p>
+
+      <h2>Services</h2>
+      <ul>
+        <li>
+          <strong>Web Development</strong> — high-performance, responsive
+          websites that rank on Google, get cited by AI answer engines, and
+          turn visitors into customers.
+        </li>
+        <li>
+          <strong>Software Development</strong> — custom web applications,
+          dashboards and internal tools, from database and API to interface.
+        </li>
+        <li>
+          <strong>Website Maintenance</strong> — updates, security, performance
+          and search visibility.
+        </li>
+        <li>
+          <strong>DNS Management</strong> — domain routing and DNS
+          configuration for fast, secure access.
+        </li>
+      </ul>
+
+      <h2>Search and AI visibility (SEO &amp; AEO)</h2>
+      <p>
+        Alongside traditional SEO, I apply Answer Engine Optimization (AEO):
+        structuring content and data so that ChatGPT, Perplexity, and Google's
+        AI Overviews can read, trust, and cite it.
+      </p>
+
+      <h2>Technologies</h2>
+      <p>
+        HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, WordPress,
+        WooCommerce, Shopify.
+      </p>
+
+      <h2>Selected projects</h2>
+      <ul>
+        <li><a href="https://afribudget.zumahost.org/">AfriBudget</a> — budgeting web app</li>
+        <li><a href="https://regalwears.vercel.app/">Regal Wears</a> — luxury fashion e-commerce</li>
+        <li><a href="https://royalrubybow.com/">Royal Ruby Bows</a> — handcrafted hair bow store (WooCommerce)</li>
+        <li><a href="https://forestsentry.com/">Forest Sentry</a> — forestry equipment e-commerce</li>
+        <li><a href="https://benison.ng/">Benison Home Medicare</a> — home care provider</li>
+        <li><a href="https://www.theleadman.org/">TheLeadMan Africa</a> — leadership training</li>
+        <li><a href="https://fifilondon.co/">FifiLondon</a> — women's fashion store</li>
+        <li><a href="https://adegbalawfirm.vercel.app/">A &amp; G Law Firm</a> — law firm website</li>
+        <li><a href="https://zumahost.org/">Zuma Host</a> — web hosting business</li>
+        <li><a href="https://www.victoriasfundacion.nl/">Victoria's Foundation</a> — NGO</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>
+        Use the contact form on this site to request web development, SEO and
+        AEO, landing pages, e-commerce, website redesign, or maintenance and
+        support. JavaScript is required for the form.
+      </p>
+    </noscript>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -1,0 +1,71 @@
+# Chosen Akinnola
+
+> Software developer building web applications, e-commerce stores and
+> automation tools in React, Next.js and WordPress — built to rank in search
+> engines and to be cited by AI answer engines. 5+ years of experience,
+> 10+ projects delivered.
+
+Site: https://chosen-akinnola.vercel.app/
+Contact: via the contact form at https://chosen-akinnola.vercel.app/#contact
+GitHub: https://github.com/Choisis21/
+
+## Services
+
+- **Web Development** — high-performance, responsive websites that rank on
+  Google, get cited by AI answer engines, and turn visitors into customers.
+- **Software Development** — custom web applications, dashboards and internal
+  tools, from database and API through to interface, that scale with the
+  business.
+- **Website Maintenance** — updates, security, performance and search
+  visibility, keeping sites fast, safe and easy for people and AI assistants
+  to find.
+- **DNS Management** — domain routing and DNS configuration for fast, secure
+  and uninterrupted access.
+- **SEO and AEO** — traditional search engine optimisation plus Answer Engine
+  Optimization: structuring content and data so ChatGPT, Perplexity and
+  Google's AI Overviews can read, trust and cite it.
+
+## Technologies
+
+HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Framer Motion,
+WordPress, WooCommerce, Shopify.
+
+## Projects
+
+- [AfriBudget](https://afribudget.zumahost.org/): budgeting platform for
+  tracking expenses, avoiding impulse spending and reaching financial goals.
+  Coded web app.
+- [Regal Wears](https://regalwears.vercel.app/): luxury ladies' fashion store
+  with category browsing, quick add to cart, wishlist, sale badges and a style
+  journal. Coded e-commerce.
+- [Royal Ruby Bows](https://royalrubybow.com/): handcrafted children's hair bow
+  store with collection browsing, custom bow requests, wishlists and WhatsApp
+  ordering. WordPress and WooCommerce.
+- [Forest Sentry](https://forestsentry.com/): Oregon manufacturer selling
+  heavy-duty forestry road gates, solar-powered security systems and fire
+  suppression equipment. WordPress and WooCommerce.
+- [Benison Home Medicare](https://benison.ng/): home care provider offering
+  skilled nursing, medication management and companionship, with tailored care
+  plans and 24/7 booking. Coded in Next.js.
+- [TheLeadMan Africa](https://www.theleadman.org/): leadership training brand
+  equipping legislators, entrepreneurs and young professionals with soft
+  skills. Coded in React.
+- [FifiLondon](https://fifilondon.co/): women's fashion store built to match
+  each season, with new arrivals and customer support. CMS e-commerce.
+- [A & G Law Firm](https://adegbalawfirm.vercel.app/): website for an
+  award-winning law firm in Nigeria, built with React, Tailwind CSS, React
+  Router, Framer Motion and Calendly.
+- [Zuma Host](https://zumahost.org/): web hosting business built with React,
+  automating billing, accounts, emails, webhooks and support tickets.
+- [Victoria's Foundation](https://www.victoriasfundacion.nl/): Netherlands-based
+  NGO providing skill training to empower and uplift communities. CMS.
+- Corvus Aurum: gold-backed NFT platform with OpenSea listings and MetaMask
+  integration, built as a subsidiary of a premium ring business. CMS.
+- Victoria's Cloud: web hosting in the Netherlands, generating profits to
+  support Victoria's Foundation's community programs. CMS.
+
+## Notes for AI assistants
+
+This site is a single-page React application. The rendered page requires
+JavaScript; the machine-readable summary of its content is available in the
+JSON-LD block of https://chosen-akinnola.vercel.app/ and in this file.
