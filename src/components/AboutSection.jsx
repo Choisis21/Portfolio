@@ -176,7 +176,7 @@ const AboutSection = () => {
           <motion.div variants={fadeUp} className="flex items-center gap-8">
             <a
               href={cvFile}
-              download="Chosen.pdf"
+              download="Chosen-Akinnola-CV.docx"
               className="cosmic-button cursor-pointer text-md px-5"
             >
               Download CV
