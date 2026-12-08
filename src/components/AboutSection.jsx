@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { CodeXml,Braces } from "lucide-react";
 import profileImg from "../assets/Olu.webp";
-import cvFile from "../assets/Chosen.pdf";
+import cvFile from "../assets/Chosen.docx";
 
 /* ------------------------------
    Animation Variants
